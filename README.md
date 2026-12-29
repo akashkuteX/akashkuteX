@@ -73,6 +73,8 @@ Local-first AI coding assistant with hybrid code retrieval, source citations, in
 
 **91.4% reduction in code-completion latency** — 2.58 s to 223.2 ms (warm).
 
+![CodePilot architecture](./codepilot-architecture.png)
+
 
 
 ### [SmartSearch](https://github.com/akashkuteX/SmartSearch) — AI-powered search and recommendation engine
@@ -80,6 +82,8 @@ Local-first AI coding assistant with hybrid code retrieval, source citations, in
 E-commerce search engine combining lexical and vector retrieval, personalized recommendations, and optional AI-powered query enrichment.
 
 **166.84 ms P95 hybrid search latency** in local benchmarks.
+
+![SmartSearch architecture](./smartsearch-architecture.png)
 
 
 
