@@ -6,9 +6,8 @@ Open to Software Engineer, Backend Engineer, and Applied AI Engineer roles.
 
 [Portfolio](https://www.akashkute.com) · [LinkedIn](https://www.linkedin.com/in/akash-kute) · [Email](mailto:kuteakash51@gmail.com)
 
-- Reduced PostgreSQL query latency from **3.2 s to 280 ms** on a 500K+ row table through indexing.
+- Optimized PostgreSQL queries at **Mazecare** using composite indexes and keyset pagination to address full-table scans.
 - Built healthcare SaaS features and APIs supporting **11 clinics**, with tenant isolation and idempotent payment processing.
-- Reduced warm code-completion latency by **91.4%** in CodePilot, a local-first AI coding assistant.
 - Reduced duplicate payment incidents from approximately **10/month to near zero** across 3K+ monthly transactions.
 
 ## Tech stack
@@ -32,7 +31,7 @@ Open to Software Engineer, Backend Engineer, and Applied AI Engineer roles.
   <img src="https://cdn.simpleicons.org/opensearch/6AC1FE" alt="OpenSearch" title="OpenSearch" height="36" width="36" /> &nbsp; &nbsp;
   <img src="https://cdn.simpleicons.org/clickhouse/FFCC01" alt="ClickHouse" title="ClickHouse" height="36" width="36" /> &nbsp; &nbsp;
   <img src="https://cdn.simpleicons.org/ollama/9CA3AF" alt="Ollama" title="Ollama" height="36" width="36" /> &nbsp; &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://skillicons.dev/icons?i=aws" alt="AWS" title="AWS" height="36" width="36" /> &nbsp; &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" height="36" width="36" /> &nbsp; &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" height="36" width="36" /> &nbsp; &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" height="36" width="36" />
@@ -73,19 +72,15 @@ Local-first AI coding assistant with hybrid code retrieval, source citations, in
 
 **91.4% reduction in code-completion latency** — 2.58 s to 223.2 ms (warm).
 
-![CodePilot architecture](./codepilot-architecture.png)
-
-
+![CodePilot architecture](assets/codepilot-architecture.png)
 
 ### [SmartSearch](https://github.com/akashkuteX/SmartSearch) — AI-powered search and recommendation engine
 
-E-commerce search engine combining lexical and vector retrieval, personalized recommendations, and optional AI-powered query enrichment.
+E-commerce search engine with hybrid retrieval, personalized recommendations, optional AI-powered query enrichment, and Kafka-driven catalog synchronization.
 
 **166.84 ms P95 hybrid search latency** in local benchmarks.
 
-![SmartSearch architecture](./smartsearch-architecture.png)
-
-
+![SmartSearch architecture](assets/smartsearch-architecture.png)
 
 ### [LedgerFlow](https://github.com/akashkuteX/LedgerFlow) — Transaction-safe ledger service
 
