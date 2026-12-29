@@ -1,56 +1,95 @@
-## Hi, I'm Akash Kute 👋
-**MS Information Systems @ Syracuse University · Distributed Systems · Observability · SDE-I**
+# Akash Kute
 
----
+**I build backend systems, data-intensive applications, and applied AI tools.**  
+M.S. Information Systems, Syracuse University · Previously at Mazecare and S2K Technologies.  
+Open to Software Engineer, Backend Engineer, and Applied AI Engineer roles.
 
-🔭 Building **TimeTrace** — a distributed tracing & observability platform (Go · Kafka · ClickHouse · OpenTelemetry · Redis)  
-🚀 Also working on a **Cloud-Native Air Quality Monitoring** platform (FastAPI · React · MongoDB · Kubernetes)  
-🎓 Graduating May 2026 · Actively looking for **SDE-I roles** in distributed systems, platform engineering & observability  
-♟️ Chess player · Systems thinker · Fan of clean abstractions  
-💬 Reach me at [kuteakash51@gmail.com](mailto:kuteakash51@gmail.com)
+[Portfolio](https://www.akashkute.com) · [LinkedIn](https://www.linkedin.com/in/akash-kute) · [Email](mailto:kuteakash51@gmail.com)
 
----
+- Reduced PostgreSQL query latency from **3.2 s to 280 ms** on a 500K+ row table through indexing.
+- Built healthcare SaaS features and APIs supporting **11 clinics**, with tenant isolation and idempotent payment processing.
+- Reduced warm code-completion latency by **91.4%** in CodePilot, a local-first AI coding assistant.
+- Reduced duplicate payment incidents from approximately **10/month to near zero** across 3K+ monthly transactions.
 
-### 🛠 Tech Stack
+## Tech stack
 
-**Languages**  
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" alt="Go" title="Go" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" height="36" width="36" />
+  <br>
+  <sub>Python · Java · TypeScript · Go &nbsp; | &nbsp; FastAPI · Spring Boot · Node.js · PostgreSQL</sub>
+</p>
 
-**Infrastructure & Observability**  
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat&logo=clickhouse&logoColor=black)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat&logo=opentelemetry&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" title="Redis" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.simpleicons.org/apachekafka/9CA3AF" alt="Kafka" title="Kafka" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.simpleicons.org/opensearch/6AC1FE" alt="OpenSearch" title="OpenSearch" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.simpleicons.org/clickhouse/FFCC01" alt="ClickHouse" title="ClickHouse" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.simpleicons.org/ollama/9CA3AF" alt="Ollama" title="Ollama" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" height="36" width="36" /> &nbsp; &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" height="36" width="36" />
+  <br>
+  <sub>Redis · Kafka · OpenSearch · ClickHouse · Ollama · AWS · Docker · Kubernetes · GitHub Actions</sub>
+</p>
 
-**Frontend & Backend**  
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
+<sub>Also working with SQL, pgvector, RAG, embeddings, tool calling, and evaluation pipelines.</sub>
 
-**Databases**  
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+## Experience
 
----
+**Syracuse University — Software Developer, AI Research** · Jun 2026–Present
 
-### 🚀 Featured Projects
+- Built a Python evaluation pipeline that reduced scoring turnaround by approximately 60% across 25+ runs.
 
-| Project | Description | Stack |
-|---|---|---|
-| ⚡ **TimeTrace** | Distributed tracing pipeline with end-to-end observability | Go · Kafka · ClickHouse · OTel · Redis |
-| 🌍 **AirTrace** | Cloud-native air quality monitoring microservices platform | FastAPI · React · MongoDB · K8s |
+**Mazecare — Software Engineer** · Apr 2023–Jun 2024
 
----
+- Developed multi-tenant web applications and 15+ REST APIs, reducing clinic onboarding from weeks to days.
+- Reduced regression defects by 45% through expanded CI test coverage.
 
-### 🤝 Connect
+**S2K Technologies — Software Engineer** · Apr 2022–Apr 2023
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-akash--kute-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/akash-kute)
-[![Email](https://img.shields.io/badge/Email-kuteakash51@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:kuteakash51@gmail.com)
+- Improved P95 latency by 25% on paths serving 10K+ daily requests by resolving an N+1 query pattern.
+- Reduced CI/CD pipeline duration by 30% through parallel builds and incremental deployments.
 
-> Open to SDE-I roles · US (visa sponsorship required)
+## Open source
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [KubeStellar Console](https://github.com/kubestellar/console) | [#25927](https://github.com/kubestellar/console/pull/25927) — Authored the Hardware Health dashboard card technical reference and changelog fragment. | Merged |
+| [Apache Airflow](https://github.com/apache/airflow) | [#79729](https://github.com/apache/airflow/pull/79729) — Migrated task asset validation to asynchronous database sessions, with compatibility and database tests across SQLite, PostgreSQL, and MySQL. | Open |
+
+## Selected projects
+
+### [CodePilot](https://github.com/akashkuteX/CodePilot) — Local AI coding assistant
+
+Local-first AI coding assistant with hybrid code retrieval, source citations, incremental indexing, and controlled agentic edits.
+
+**91.4% reduction in code-completion latency** — 2.58 s to 223.2 ms (warm).
+
+
+
+### [SmartSearch](https://github.com/akashkuteX/SmartSearch) — AI-powered search and recommendation engine
+
+E-commerce search engine combining lexical and vector retrieval, personalized recommendations, and optional AI-powered query enrichment.
+
+**166.84 ms P95 hybrid search latency** in local benchmarks.
+
+
+
+### [LedgerFlow](https://github.com/akashkuteX/LedgerFlow) — Transaction-safe ledger service
+
+*Python · FastAPI · PostgreSQL · Docker · pytest · Locust*
+
+A double-entry ledger with idempotent transfers, row-level locking, reconciliation, and fault-injection tests.
+
+## Also building
+
+- [TimeTrace](https://github.com/akashkuteX/timetrace) — Distributed event tracing and replay, load-tested at the equivalent of **5M+ events/day**.
+- [Schemantic](https://github.com/akashkuteX/Schemantic) — Multi-agent database intelligence for natural-language queries, schema retrieval, SQL validation, and reporting (in development).
