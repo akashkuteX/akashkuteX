@@ -4,7 +4,7 @@
 M.S. Information Systems, Syracuse University · Previously at Mazecare and S2K Technologies.  
 Open to Software Engineer, Backend Engineer, and Applied AI Engineer roles.
 
-[Portfolio](https://www.akashkute.com) · [LinkedIn](https://www.linkedin.com/in/akash-kute) · [Email](mailto:kuteakash51@gmail.com)
+[Portfolio](https://www.akashkute.com) · [LinkedIn](https://www.linkedin.com/in/akash-kute) · [Medium](https://medium.com/@kuteakash51) · [Email](mailto:kuteakash51@gmail.com)
 
 - Optimized PostgreSQL queries at **Mazecare** using composite indexes and keyset pagination to address full-table scans.
 - Built healthcare SaaS features and APIs supporting **11 clinics**, with tenant isolation and idempotent payment processing.
@@ -63,6 +63,18 @@ Open to Software Engineer, Backend Engineer, and Applied AI Engineer roles.
 | --- | --- | --- |
 | [KubeStellar Console](https://github.com/kubestellar/console) | [#25927](https://github.com/kubestellar/console/pull/25927) — Authored the Hardware Health dashboard card technical reference and changelog fragment. | Merged |
 | [Apache Airflow](https://github.com/apache/airflow) | [#79729](https://github.com/apache/airflow/pull/79729) — Migrated task asset validation to asynchronous database sessions, with compatibility and database tests across SQLite, PostgreSQL, and MySQL. | Open |
+
+## Technical writing
+
+**[Software Factory: How Modern Engineering Teams Build Software at Scale](https://medium.com/@kuteakash51/software-factory-how-modern-engineering-teams-build-software-at-scale-e8cb60a27f4e)**  
+<sub>Software Engineering · System Design · DevOps | Dec 2026</sub>
+
+How engineering teams take software from requirements to production through automated testing, CI/CD, deployment, observability, and continuous feedback.
+
+**[Migrating 100M Rows from PostgreSQL to MySQL Without Downtime](https://medium.com/@kuteakash51/migrating-100-million-rows-from-postgresql-to-mysql-without-downtime-1c6fe43f3bfe)**  
+<sub>Database Engineering · Distributed Systems · Data Migration | Sep 2026</sub>
+
+A zero-downtime migration strategy covering change data capture (CDC), backfill coordination, shadow reads, data validation, progressive cutover, and rollback.
 
 ## Selected projects
 
